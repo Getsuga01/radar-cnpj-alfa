@@ -1,0 +1,2 @@
+[console_scripts]
+radar-cnpj = radar_cnpj.cli:main

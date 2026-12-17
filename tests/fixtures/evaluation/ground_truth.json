@@ -1,0 +1,52 @@
+[
+  {
+    "file": "data.csv",
+    "line": 0,
+    "rule_id": "CSV-CNPJ-LEADING-ZEROS"
+  },
+  {
+    "file": "models.py",
+    "line": 7,
+    "rule_id": "PY-CNPJ-INT-ANNOTATION"
+  },
+  {
+    "file": "models.py",
+    "line": 10,
+    "rule_id": "PY-CNPJ-BIGINTEGER-ANNOTATION"
+  },
+  {
+    "file": "models.py",
+    "line": 13,
+    "rule_id": "PY-CNPJ-NUMERIC-ANNOTATION"
+  },
+  {
+    "file": "models.py",
+    "line": 17,
+    "rule_id": "PY-CNPJ-DECIMAL-ANNOTATION"
+  },
+  {
+    "file": "models.py",
+    "line": 23,
+    "rule_id": "PY-CNPJ-INT-ASSIGNMENT"
+  },
+  {
+    "file": "models.py",
+    "line": 31,
+    "rule_id": "PY-CNPJ-SQLALCHEMY-BIGINTEGER"
+  },
+  {
+    "file": "models.py",
+    "line": 36,
+    "rule_id": "PY-CNPJ-SQLALCHEMY-NUMERIC"
+  },
+  {
+    "file": "schema.sql",
+    "line": 6,
+    "rule_id": "SQL-CNPJ-BIGINT"
+  },
+  {
+    "file": "schema.sql",
+    "line": 13,
+    "rule_id": "SQL-CNPJ-NUMERIC"
+  }
+]
